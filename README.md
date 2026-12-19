@@ -1,8 +1,9 @@
-# MyCursorRules
+# ai-coding-rules
 
-Portable Cursor rules I use day to day. They encode Clean / Hexagonal architecture, Clean Code defaults, and a page-local hexagonal UI layout so agents keep structure consistent across projects.
+Portable rules for AI coding assistants I use day to day. They encode Clean / Hexagonal architecture, Clean Code defaults, a page-local hexagonal UI layout, and agent engineering policies so agents keep structure consistent across projects.
 
-All rules live in [`.cursor/rules/`](.cursor/rules/) and are set to `alwaysApply: true`.
+- **Cursor** rules live in [`.cursor/rules/`](.cursor/rules/) and are set to `alwaysApply: true`.
+- **Claude Code** agents, rules, and skills live in [`.claude/`](.claude/).
 
 ## Override model
 
