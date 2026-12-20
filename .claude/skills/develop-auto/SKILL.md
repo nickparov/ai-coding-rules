@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # /develop-auto
 
-Run the JobScout development workflow end to end without pausing for approval.
+Run the development workflow end to end without pausing for approval.
 
 **Task:** $ARGUMENTS
 
@@ -54,6 +54,6 @@ Reply with a concise summary:
 - Outcome: PASS, or stopped (and why)
 - Plan file link (its *At a glance* section and diagrams summarize the change)
 - Files changed (from the final CHANGES)
-- Check results from the final REPORT (typecheck, tests, UI build)
+- Check results from the final REPORT (each check the tester ran)
 - Assumptions made, deviations, and any minor findings left open
 - Number of fix cycles used

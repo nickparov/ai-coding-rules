@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 # /develop-manual
 
-Run the JobScout development workflow one stage at a time, with the user approving each stage before the next begins.
+Run the development workflow one stage at a time, with the user approving each stage before the next begins.
 
 **Task:** $ARGUMENTS
 
@@ -52,4 +52,4 @@ Prompt `tester` with the task, PLAN, and CHANGES. Keep its output as **REPORT**.
 
 ## Done
 
-When the user confirms, reply with a concise summary: files changed, final check results (typecheck, tests, UI build), assumptions and deviations, findings the user chose to accept, and how many iterations each stage took.
+When the user confirms, reply with a concise summary: files changed, final check results (each check the tester ran), assumptions and deviations, findings the user chose to accept, and how many iterations each stage took.
